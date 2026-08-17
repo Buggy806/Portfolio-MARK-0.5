@@ -5,4 +5,4 @@ sidebar>Education Sidebar>Contact Us doesn't work. Because I got nothing to show
 there as of now.
 Hope you enjoy!  :)
 
-link---->
+link---->https://buggy806.github.io/Portfolio-MARK-0.5/
