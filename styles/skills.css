@@ -1,0 +1,95 @@
+.skill-row{
+    display: flex;
+    position:relative;
+
+    flex-direction: row;
+    justify-content: space-between;
+    gap:50px;
+    row-gap: 10px;
+    flex-wrap:wrap;
+
+    width:100%;
+    height:800px;
+    padding: 0px 250px;
+    border: none;
+}
+.skill-info{
+    display:flex;
+    flex-direction:column;
+    background-color: rgb(53, 49, 49);
+    height: 270px;
+    width:230px;
+    border: none;
+    border-radius: 6px;
+
+    margin-top:70px;
+
+    align-items: center;
+    transition: all 0.2s ease;
+}
+.skill-info:hover{
+    transform:scale(1.1);
+    box-shadow: 0 0 10px rgb(113, 120, 187);
+}
+.skill-icon-row{
+    display:flex;
+    background-color: rgb(255, 255, 245);
+    width:200px;
+    height:200px;
+    border-radius:4px;
+    margin-top:20px;
+    align-items: center;
+    justify-content: center;
+}
+.logo-html{
+    width:180px;
+    aspect-ratio: 1/1;
+    object-fit:cover;
+}
+.logo-css{
+    width:220px;
+    aspect-ratio: 1/1;
+    object-fit:cover;
+}
+.logo-js{
+    width:180px;
+    aspect-ratio: 1/1;
+    object-fit:cover;
+}
+.logo-java{
+    width:210px;
+    aspect-ratio: 1/1;
+    object-fit:cover;
+}
+.logo-c{
+    width:180px;
+    aspect-ratio: 1/1;
+    object-fit:cover;
+}
+.logo-cpp{
+    width:180px;
+    aspect-ratio: 1/1;
+    object-fit:cover;
+}
+
+.skill-title-row{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(44, 31, 80);
+    position:absolute;
+    height:70px;
+    width:180px;
+    top:10px;
+    left:50px;
+    margin-left: 0px;
+    border-radius: 35px;
+}
+.skill-title-row i{
+    margin-right: 10px;
+}
+.skill-name{
+    font-size: 20px;
+    line-height: 50px;
+    font-weight: 900;
+}
